@@ -30,5 +30,21 @@ libapache2-mod-php - Used by apache to handle PHP files,
 php-mysql - PHP module that allows PHP to connect to MySQL 
 
 ### Add PHPmyadmin for the database: 
-run `sudo apt install phpmyadmin`
+run `sudo apt install phpmyadmin`<br><br>
+### Database:
+Set up the username and password for the phpmyadmin.
+Open the database and create table with id, original_url and short_code.
+or type `mysql -uroot -p`
+Enter the password and write query:<br>
+`CREATE DATABASE url_shortener;
+USE url_shortener;
+CREATE TABLE urls (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    original_url VARCHAR(255) NOT NULL,
+    short_code VARCHAR(10) NOT NULL
+);`
+
+
+
+
 
